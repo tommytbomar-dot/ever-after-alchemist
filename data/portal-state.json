@@ -1,0 +1,28 @@
+{
+  "EAA-2026-ROSE": {
+    "referenceId": "EAA-2026-ROSE",
+    "coupleNames": "Claire & Hudson Morgan",
+    "eventType": "Estate Wedding",
+    "eventDate": "2027-04-17",
+    "venue": "The Villa Tyler",
+    "city": "Tyler, TX",
+    "packageName": "The Forevermore Collection (8 Hours)",
+    "durationLabel": "8 Hours · 3:30 PM – 11:30 PM",
+    "totalPrice": 500,
+    "retainerPaid": 250,
+    "balanceDue": 250,
+    "balanceDueDate": "2027-04-03",
+    "status": "Confirmed",
+    "assignedConcierge": "Ever After Atelier Team",
+    "deliveryWindow": "2:30 PM – 3:45 PM",
+    "pickupWindow": "11:30 PM",
+    "preferences": {
+      "neonSignId": "better-together",
+      "floorStylingId": "heirloom-oxblood",
+      "phoneFinishId": "cream-brass",
+      "greetingScript": "Welcome to our favorite night at The Villa! Leave your favorite memory or marriage advice after the tone.",
+      "venueLoadInNote": "Enter via north courtyard gate; covered loggia outlet confirmed by venue coordinator."
+    },
+    "updatedAt": "2026-12-19T12:00:00.000Z"
+  }
+}

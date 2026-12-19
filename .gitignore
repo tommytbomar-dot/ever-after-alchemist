@@ -1,0 +1,18 @@
+# Netlify local state
+.netlify
+
+# Next.js build output
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env*.local
+.env
+
+# Runtime temp files
+data/*.tmp
+*.log
+.DS_Store
